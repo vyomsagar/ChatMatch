@@ -4,7 +4,8 @@ import JoinForm from './components/JoinForm.jsx'
 import Waiting from './components/Wating.jsx'
 import ChatRoom from './components/ChatRoom.jsx'
 
-const SERVER = import.meta.env.VITE_SERVER_URL || 'https://chatmatch.onrender.com'
+const SERVER = 'https://chatmatch.onrender.com';
+
 
 
 export default function App() {
